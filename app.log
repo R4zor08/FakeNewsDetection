@@ -1,0 +1,28 @@
+2025-06-09 00:24:47,002 - INFO - Assets path configured: C:\Users\Admin\OneDrive\Documents\Fake news Detector\assets
+2025-06-09 00:24:47,011 - INFO - Starting up TCP server on localhost:55748
+2025-06-09 00:24:47,029 - INFO - Flet app has started...
+2025-06-09 00:24:47,043 - INFO - App URL: tcp://localhost:55748
+2025-06-09 00:24:47,044 - INFO - Starting Flet View app...
+2025-06-09 00:24:47,052 - INFO - Looking for Flet executable at: C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\flet_desktop\app\flet\flet.exe
+2025-06-09 00:24:47,055 - INFO - Flet View found in: C:\Users\Admin\AppData\Roaming\Python\Python313\site-packages\flet_desktop\app\flet\flet.exe
+2025-06-09 00:24:47,460 - INFO - App session started
+2025-06-09 00:24:47,751 - ERROR - Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Documents\Fake news Detector\main.py", line 1429, in main
+    initialize_models()
+    ^^^^^^^^^^^^^^^^^
+NameError: name 'initialize_models' is not defined
+
+2025-06-09 00:24:47,793 - ERROR - Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Documents\Fake news Detector\main.py", line 1429, in main
+    initialize_models()
+    ^^^^^^^^^^^^^^^^^
+NameError: name 'initialize_models' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\OneDrive\Documents\Fake news Detector\main.py", line 1434, in main
+    show_snackbar("Model initialization failed", "danger")
+    ^^^^^^^^^^^^^
+NameError: name 'show_snackbar' is not defined
+
